@@ -1,0 +1,10 @@
+﻿#,Elemento,Método,Valor (m),Evidencia,Estado
+1,Hoja puerta PUERTA 0.80,DIST manual,0.8000 m,"ΔX=-0.8000, ΔY=0, Ang=180°",✅ Verificado
+2,Espesor muro WALL 1 100,DIST manual,0.1500 m,"ΔX=0, ΔY=-0.1500, Ang=270°",✅ Verificado
+3,Zona estacionamiento 36C7,Query DWG,"Área=20.00 m², Per=18.00 m","4 vértices, Basement",✅ Verificado — no es recinto habitable
+4,Zona estacionamiento 36C8,Query DWG,"Área=5.76 m², Per=9.60 m","4 vértices, Basement",✅ Verificado — no es recinto habitable
+5,Zona estacionamiento 36C9,Query DWG,"Área=31.04 m², Per=24.80 m","6 vértices, Basement",✅ Verificado — no es recinto habitable
+6,Dimensiones de habitaciones,DIST pendiente,—,—,⏳ Pendiente
+7,Dimensiones de pasillos,DIST pendiente,—,—,⏳ Pendiente
+8,Dimensiones de baños,DIST pendiente,—,—,⏳ Pendiente
+9,Área total del piso,Sin polilíneas cerradas,—,No calculable automáticamente,❌ No disponible

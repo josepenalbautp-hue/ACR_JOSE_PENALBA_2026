@@ -1,0 +1,24 @@
+Nombre,Color_Index,R,G,B,Tipo_Linea,Grosor_mm,Encendida,Congelada,Bloqueada,Graficable,En_Uso,Transparencia,Observacion
+0,7,,,Continuous,0.25 (Default),TRUE,FALSE,FALSE,TRUE,TRUE,byLayer,Capa base del sistema
+Defpoints,7,,,Continuous,0.25 (Default),TRUE,FALSE,FALSE,FALSE,TRUE,byLayer,Capa de puntos de cota — no graficable
+5,252,,,Continuous,0.25 (Default),TRUE,FALSE,FALSE,TRUE,TRUE,byLayer,Nombre numerico — posible grosor de referencia
+0.2,2,,,Continuous,0.25 (Default),TRUE,FALSE,FALSE,TRUE,TRUE,byLayer,Nombre numerico — contiene bloques (mobiliario/arbustos)
+1,2,,,Continuous,0.25 (Default),TRUE,FALSE,FALSE,TRUE,TRUE,byLayer,Nombre numerico — contiene bloques (puertas)
+2,2,,,Continuous,0.25 (Default),TRUE,FALSE,FALSE,TRUE,TRUE,byLayer,Nombre numerico — contiene bloques (sanitarios)
+4,21,,,Continuous,0.25 (Default),TRUE,FALSE,FALSE,TRUE,TRUE,byLayer,Nombre numerico — pocas entidades
+0.1,1,,,Continuous,0.25 (Default),TRUE,FALSE,FALSE,TRUE,TRUE,byLayer,Nombre numerico — contiene bloques (camas/autos)
+0.25,171,,,Continuous,0.25 (Default),TRUE,FALSE,FALSE,TRUE,TRUE,byLayer,Nombre numerico — 1 entidad
+0.5,5,,,Continuous,0.25 (Default),TRUE,FALSE,FALSE,TRUE,TRUE,byLayer,Nombre numerico — 1 entidad
+DOOR WINDOW 1 100,,102,102,102,Continuous,0.15,TRUE,FALSE,FALSE,TRUE,TRUE,byLayer,Puertas y ventanas — 1076 entidades
+FURNITURE F 1 100,,147,151,154,Continuous,0.13,TRUE,FALSE,FALSE,TRUE,TRUE,byLayer,Mobiliario — 4526 entidades (49.6% del total)
+WALL 1 100,250,,,Continuous,0.30,TRUE,FALSE,FALSE,TRUE,TRUE,byLayer,Muros — 2264 entidades (24.8% del total)
+TREE I 1 100,,175,180,207,Continuous,0.09,TRUE,FALSE,FALSE,TRUE,TRUE,60%,Vegetacion — transparencia 60%
+SEGMENTED 1 100,253,,,Continuous,0.35,TRUE,FALSE,FALSE,TRUE,TRUE,byLayer,Segmentado — 275 entidades; 3 polilineas cerradas (estacionamiento Basement)
+HATCH F 1 100,,201,201,201,Continuous,0.00,TRUE,FALSE,FALSE,TRUE,TRUE,byLayer,Hatching/rellenos — 126 entidades
+CUT 1 100,,46,46,46,ACAD_ISO12W100,0.05,TRUE,FALSE,FALSE,TRUE,TRUE,byLayer,Cortes — linea ISO12; 24 polilineas cerradas area=0.0361 m2 c/u
+01-Text 1 100,250,,,Continuous,0.25 (Default),TRUE,FALSE,FALSE,TRUE,TRUE,0%,Textos — 10 rotulos de vistas (mtext); transparencia 0%
+gas,211,,,GAS_LINE,0.25 (Default),TRUE,FALSE,FALSE,TRUE,FALSE,byLayer,HVAC/MEP — VACIA; linea tipo GAS_LINE
+agua caliente,10,,,ACAD_ISO12W100,0.25 (Default),TRUE,FALSE,FALSE,TRUE,FALSE,byLayer,HVAC/MEP — VACIA; linea ISO12
+agua fria,150,,,TRAZO_Y_PUNTO,0.25 (Default),TRUE,FALSE,FALSE,TRUE,FALSE,byLayer,HVAC/MEP — VACIA; linea TRAZO_Y_PUNTO
+Layer1,150,,,GAS_LINE,0.25 (Default),TRUE,FALSE,FALSE,TRUE,FALSE,byLayer,Sin nombre descriptivo — VACIA; linea GAS_LINE
+SCI,110,,,SCILINE,0.25 (Default),TRUE,FALSE,FALSE,TRUE,FALSE,byLayer,HVAC/MEP — VACIA; linea SCILINE (sistema contra incendio?)

@@ -1,0 +1,9 @@
+﻿#,Observación,Impacto en proyecto HVAC
+1,INSUNITS e MEASUREMENT incorrectos — el DWG declara Imperial/Inches pero la geometría está en metros,Alto — cualquier herramienta que lea INSUNITS calculará mal las unidades
+2,Archivo en carpeta 00_ORIGINALES_NO_MODIFICAR — riesgo de modificar el original,Alto — mover a carpeta de trabajo antes de cualquier edición
+3,"Capas HVAC vacías — gas, agua caliente, agua fría, SCI, Layer1 existen pero sin entidades",Alto — el DWG es base arquitectónica; el diseño HVAC debe dibujarse sobre él
+4,Sin polilíneas cerradas de recintos — no es posible calcular áreas automáticamente,Alto — para cargas térmicas se deben medir recintos con DIST o trazar polilíneas en nueva capa
+5,"Bloque A$C1E3A252D — nombre anónimo/dinámico, función no identificada","Medio — verificar visualmente si es escalera, ducto o elemento estructural"
+6,Layout solo para PNG — no hay layout de impresión en papel estándar,Bajo — para presentación académica puede ser suficiente
+7,"Capas con nombres numéricos (0.1, 0.2, 1, 2, etc.) — convención no estándar",Bajo — dificulta la lectura del DWG para terceros
+8,Second Floor ≈ Third Floor — los bloques del Third Floor (X~210–250) son casi espejo del Second Floor,Informativo — el edificio tiene pisos tipo repetitivos

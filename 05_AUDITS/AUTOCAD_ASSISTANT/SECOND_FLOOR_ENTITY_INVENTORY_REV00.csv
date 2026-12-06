@@ -1,0 +1,63 @@
+Handle,Bloque,Pos_X,Pos_Y,Pos_Z,Capa,Rotacion_deg,Zona,Tipo_espacio
+2E1C,CAMA1B,183.4527,20.2385,0.0000,0.1,90,Second Floor,Habitacion
+2E1D,CAMA,177.7777,27.5519,0.0000,0.1,180,Second Floor,Habitacion
+2E1E,CAMA,172.6823,36.0038,0.0000,0.1,0,Second Floor,Habitacion
+30AB,INO-1,181.1027,29.8769,0.0000,2,180,Second Floor,Bano
+30AC,LAV-2,181.1027,29.2769,0.0000,2,180,Second Floor,Bano
+30AD,PUERTA 0.90,178.8527,30.4019,0.0000,1,180,Second Floor,Acceso habitacion
+30AE,PUERTA 0.70,179.8277,29.5269,0.0000,1,180,Second Floor,Acceso bano
+30AF,CAMA,184.6223,27.5519,0.0000,0.1,180,Second Floor,Habitacion
+30B0,INO-1,181.2527,29.8769,0.0000,2,180,Second Floor,Bano
+30B1,LAV-2,181.2527,29.2769,0.0000,2,180,Second Floor,Bano
+30B2,PUERTA 0.90,183.5027,30.4019,0.0000,1,180,Second Floor,Acceso habitacion
+30B3,PUERTA 0.70,182.5277,29.5269,0.0000,1,180,Second Floor,Acceso bano
+30BA,INO-1,181.1027,25.1269,0.0000,2,0,Second Floor,Bano
+30BB,LAV-2,181.1027,25.6769,0.0000,2,0,Second Floor,Bano
+30BC,PUERTA 0.90,178.8527,24.5519,0.0000,1,0,Second Floor,Acceso habitacion
+30BD,PUERTA 0.70,179.8277,25.4269,0.0000,1,0,Second Floor,Acceso bano
+30BE,CAMA,184.6308,27.4019,0.0000,0.1,0,Second Floor,Habitacion
+30BF,INO-1,181.2527,25.0769,0.0000,2,360,Second Floor,Bano
+30C0,LAV-2,181.2527,25.6769,0.0000,2,360,Second Floor,Bano
+30C1,PUERTA 0.90,183.5027,24.5519,0.0000,1,0,Second Floor,Acceso habitacion
+30C2,PUERTA 0.70,182.5277,25.4269,0.0000,1,360,Second Floor,Acceso bano
+30CB,CAMA1.5,177.8027,20.5805,0.0000,0.1,90,Second Floor,Habitacion
+30CC,INO-1,177.6527,19.9769,0.0000,2,180,Second Floor,Bano
+30CD,LAV-2,177.6527,21.8269,0.0000,2,180,Second Floor,Bano
+30CE,urinario,177.6527,20.9769,0.0000,2,360,Second Floor,Bano publico
+30D1,PUERTA 0.80,176.3777,22.0269,0.0000,1,270,Second Floor,Acceso
+30D4,PUERTA 0.90,184.3527,22.9019,0.0000,1,180,Second Floor,Acceso habitacion
+30D5,PUERTA 0.70,180.6777,20.9769,0.0000,1,0,Second Floor,Acceso bano
+30DC,INO-1,181.9527,20.2794,0.0000,2,180,Second Floor,Bano
+30DD,LAV-2,181.9527,21.1769,0.0000,2,180,Second Floor,Bano
+30DE,PUERTA 0.70,183.3777,20.9769,0.0000,1,360,Second Floor,Acceso bano
+30DF,INO-1,182.1027,20.2794,0.0000,2,180,Second Floor,Bano
+30E0,LAV-2,182.1027,21.1769,0.0000,2,180,Second Floor,Bano
+30EA,INO-1,175.0027,32.1269,0.0000,2,90,Second Floor,Bano
+30EB,LAV-2,174.3027,32.1269,0.0000,2,90,Second Floor,Bano
+30EC,PUERTA 0.90,172.5027,32.0519,0.0000,1,0,Second Floor,Acceso habitacion
+30ED,PUERTA 0.70,173.8277,32.7269,0.0000,1,0,Second Floor,Acceso bano
+30EE,CAMA1.5,177.8027,36.2930,0.0000,0.1,0,Second Floor,Habitacion
+30EF,INO-1,181.1027,32.6519,0.0000,2,180,Second Floor,Bano
+30F0,LAV-2,179.7740,36.4554,0.0000,2,273,Second Floor,Bano
+30F1,PUERTA 0.90,184.2527,32.0519,0.0000,1,0,Second Floor,Acceso habitacion
+30F2,PUERTA 0.70,179.2277,35.5267,0.0000,1,180,Second Floor,Acceso bano
+30F3,LAV-2,180.6527,34.2267,0.0000,2,90,Second Floor,Bano
+30F4,PUERTA 0.70,181.1777,33.6269,0.0000,1,180,Second Floor,Acceso bano
+30F5,PUERTA 0.90,178.2527,32.0519,0.0000,1,0,Second Floor,Acceso habitacion
+30F6,INO-1,181.1027,35.8767,0.0000,2,0,Second Floor,Bano
+30F7,CAMA,181.2527,34.9272,0.0000,0.1,90,Second Floor,Habitacion
+316D,ARBUS,171.3371,18.9159,0.0000,0.2,272,Second Floor,Exterior/fachada
+316E,ARBUS,173.3691,18.8722,0.0000,0.2,272,Second Floor,Exterior/fachada
+316F,ARBUS,171.7456,18.7196,0.0000,0.2,272,Second Floor,Exterior/fachada
+3170,ARBUS,172.9653,18.9703,0.0000,0.2,272,Second Floor,Exterior/fachada
+317B,A$C1E3A252D,171.2211,30.4771,0.0000,0.1,270,Second Floor,Elemento dinamico (escalera?)
+317C,A$C1E3A252D,171.2211,29.7732,0.0000,0.1,270,Second Floor,Elemento dinamico (escalera?)
+317D,A$C1E3A252D,171.2211,29.0692,0.0000,0.1,270,Second Floor,Elemento dinamico (escalera?)
+3EEA,A$C1E3A252D,171.2211,28.3653,0.0000,0.1,270,Second Floor,Elemento dinamico (escalera?)
+3CA3,P0.601,171.8027,24.5519,0.0000,1,270,Second Floor,Puerta 0.60 m
+3CA4,P0.601,173.0027,24.5519,0.0000,1,90,Second Floor,Puerta 0.60 m
+3CB5,silla,176.7527,25.6144,0.0000,0.2,91,Second Floor,Mobiliario
+336F,PUERTA 0.70,175.6027,21.2019,0.0000,1,270,Second Floor,Acceso bano
+3376,PUERTA 0.90,179.7027,22.9019,0.0000,1,180,Second Floor,Acceso habitacion
+3384,PUERTA 0.80,182.4277,22.9019,0.0000,1,180,Second Floor,Acceso
+81C2,MTEXT-ROTULO,174.3175,14.8150,0.0000,01-Text 1 100,0,Second Floor,Rotulo de planta
