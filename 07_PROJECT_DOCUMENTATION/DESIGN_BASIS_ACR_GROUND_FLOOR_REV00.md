@@ -31,3 +31,7 @@ Estado: plantilla de base de diseño; no emitir como memoria de cálculo final.
 
 ## Regla de cierre
 No emitir carga numérica, caudal por recinto, puntos psicrométricos, dimensiones de ductos ni capacidad de equipo sin registrar los datos de entrada y sus fuentes. Los valores supuestos deben identificarse como supuestos y no ocultarse como datos medidos.
+
+
+## Control de rama
+Todo el trabajo versionado para esta entrega se mantiene en `main`. No crear ramas de trabajo adicionales ni cambiar de rama para las siguientes revisiones.
