@@ -63,7 +63,7 @@ El PDF sirve para comprobación visual, pero el inventario métrico/imperial deb
 
 ### 3.1 Estructura
 
-Se identificaron 20 hojas:
+Se identificaron 21 hojas:
 `00_README`, `01_PROJECT_INPUTS`, `02_COMMERCIAL_FORM`, `03_TABLE_INDEX`, `04_DB_6_1`, `05_DB_6_2`, `06_VALIDATION`, `07_CELL_DOCUMENTATION`, `08_STAGE1_6_1`, `09_DB_6_3`, `10_DB_6_4`, `11_EXAMPLES_6_1_6_2`, `12_VALIDATION_6_2_6_4`, `13_AUTO_WALL_ROOF`, `14_LISTS`, `15_DB_6_2_NORMALIZED`, `16_DB_6_4_NORMALIZED`, `17_DASHBOARD`, `18_EXAMPLES_6_3_6_17`, `19_SOLAR_VISUAL` y `20_PENDING_DATA`.
 
 La inspección localizó 195 fórmulas distribuidas por el libro. No se encontró texto coincidente con los errores estándar `#REF!`, `#DIV/0!`, `#VALUE!`, `#NAME?` o `#N/A` en la búsqueda efectuada. Tampoco se detectaron referencias a libros externos en las fórmulas recuperadas. Esto no sustituye la apertura/recalculación en Excel ni una prueba funcional completa.
