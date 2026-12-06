@@ -1,3 +1,5 @@
+> **AVISO: DOCUMENTO HISTÓRICO SUPERSEDED.** Este paquete estaba basado en GROUND FLOOR, pero el estudiante corrigió el alcance. No ejecutar estos prompts. Utilizar exclusivamente `05_AUDITS/WORK_ORDERS/PROMPTS_MULTIAGENT_ACR_SECOND_FLOOR_REV02.md`, que define SECOND FLOOR como planta correcta y está vigente en `main`.
+
 # PAQUETE DE PROMPTS MULTI-IA — ACR GROUND FLOOR — REV01
 
 **Proyecto:** ACR José Peñalba 2026  
