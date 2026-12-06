@@ -11,15 +11,15 @@
 
 ## 1. Estado y avance
 
-**Avance de preparación documental: 10%.** Se confirmó el acceso al repositorio, se inspeccionó el árbol de la rama principal y se identificaron el plano arquitectónico PDF/DWG/DXF, el libro maestro de cargas, los módulos de clase, las notas, la carta psicrométrica, el reglamento panameño y catálogos. Este porcentaje no representa avance de ingeniería calculada.
+**Avance de preparación documental: 10%.** Se confirmó el acceso al repositorio, se inspeccionó el árbol de `main` y se identificaron el plano arquitectónico PDF/DWG/DXF, el libro maestro de cargas, los módulos de clase, las notas, la carta psicrométrica, el reglamento panameño y catálogos. Este porcentaje no representa avance de ingeniería calculada.
 
 No se aumenta el porcentaje hasta incorporar resultados numéricos verificables, un trazado CAD medido y una selección de equipo sustentada.
 
 ## 2. Archivos localizados en GitHub
 
 Repositorio: https://github.com/josepenalbautp-hue/ACR_JOSE_PENALBA_2026  
-Rama base: `main`  
-Rama de trabajo: `work/acr-ground-floor-submission-2026-12-06`
+**Rama única de trabajo: `main`**  
+Los archivos de esta revisión fueron integrados directamente en `main` mediante avance rápido (fast-forward). Las siguientes modificaciones se harán exclusivamente sobre `main`.
 
 Archivos principales:
 - `00_ORIGINALES_NO_MODIFICAR/ACC José Peñalba.dwg` — dibujo base; no modificar.
@@ -87,4 +87,4 @@ La inspección automatizada del árbol encontró 110 archivos versionados. El ca
 
 ## 9. Próxima revisión
 
-La REV01 debe registrar el inventario arquitectónico de la zona, las unidades confirmadas, áreas y dimensiones por recinto, condiciones de diseño, cargas sensible/latente, CFM por recinto y balance de caudal. No declarar la tarea terminada hasta verificar el PDF final contra las hojas de cálculo y el plano CAD.
+La REV01, siempre sobre `main`, debe registrar el inventario arquitectónico de la zona, las unidades confirmadas, áreas y dimensiones por recinto, condiciones de diseño, cargas sensible/latente, CFM por recinto y balance de caudal. No declarar la tarea terminada hasta verificar el PDF final contra las hojas de cálculo y el plano CAD.
