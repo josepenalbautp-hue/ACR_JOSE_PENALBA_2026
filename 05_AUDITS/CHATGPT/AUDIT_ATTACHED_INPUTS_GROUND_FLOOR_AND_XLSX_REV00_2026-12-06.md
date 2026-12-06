@@ -146,25 +146,27 @@ Documentos YORK localizados:
 
 Los dos últimos están identificados como material de chillers; no se deben usar como fuente de selección de una manejadora de aire. La preferencia del profesor por YORK es un criterio a considerar, no una justificación para seleccionar un equipo que no sea del tipo solicitado. La selección final puede proceder de otro catálogo de clase si satisface técnicamente la carga, el caudal, ESP, serpentín, ventilación y espacio disponible.
 
-## 6. Avance global
+## 6. Avance global — corregido tras el cambio de planta
 
-Se adopta una ponderación conservadora de 100 puntos porcentuales:
+La ponderación total se conserva en 100 puntos:
 - Organización del repositorio, alcance y control de versiones: 10 %.
-- Inspección preliminar de fuentes PDF/XLSX: 10 %.
+- Auditoría de fuentes de cálculo (Excel): 2 % máximo asignado a esta fase.
 - Auditoría geométrica CAD e inventario de recintos: 10 %.
 - Cálculo de carga: 25 %.
 - Análisis psicrométrico: 10 %.
 - Trazado/dimensionamiento de ductos: 15 %.
 - Selección de difusores: 8 %.
 - Selección de UMA: 7 %.
-- Coordinación CAD, PDF y QA final: 5 %.
+- Coordinación CAD, PDF y QA final: 13 %.
 
 Estado:
-- Organización y alcance: 100 % de su etapa = 10 puntos.
-- Inspección preliminar PDF/XLSX: 20 % de su etapa = 2 puntos.
-- Las demás etapas: 0 %.
+- Organización y control documental: 10 puntos.
+- Inspección preliminar del Excel maestro: 1 punto reconocido, limitado a la identificación de hojas, datos de demostración y cobertura/estado de tablas. No equivale a una auditoría de fórmulas terminada.
+- Inspección del PDF GROUND FLOOR: 0 puntos para el diseño, porque era el plano equivocado.
+- Inspección de SECOND FLOOR y auditoría geométrica CAD: 0 puntos hasta inspeccionar la fuente correcta.
+- Cálculos, ductos, difusores, selección de UMA y PDF final: 0 puntos.
 
-**Avance global estimado: 12 %.** No incluye cálculos, selección de equipos ni planos que todavía no han sido elaborados o verificados.
+**Avance global vigente: 11 %.** El resultado se reduce desde 12 % porque la inspección visual de GROUND FLOOR no es aplicable a la entrega. La auditoría inicial del Excel se conserva parcialmente porque ese mismo workbook se utilizará en SECOND FLOOR.
 
 ## 7. Próximo hito
 
