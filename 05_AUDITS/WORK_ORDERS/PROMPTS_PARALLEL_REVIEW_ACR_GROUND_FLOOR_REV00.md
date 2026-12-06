@@ -3,7 +3,7 @@
 **Fecha:** 2026-12-06  
 **Entrega:** un solo PDF en Teams, vencimiento 2026-12-06 23:59 (Panamá)  
 **Planta elegida:** GROUND FLOOR, por ser la selección final comunicada por el estudiante.  
-**Regla común:** no editar ni sobrescribir el DWG original, el DXF de referencia ni el libro maestro. Cada agente trabaja en su copia o en modo consulta. No inventar dimensiones, datos meteorológicos, cargas, caudales, catálogo, ediciones normativas ni requisitos del profesor.
+**Regla común:** usar exclusivamente la rama `main`; no crear ramas adicionales. No editar ni sobrescribir el DWG original, el DXF de referencia ni el libro maestro. Cada agente trabaja en su copia o en modo consulta. No inventar dimensiones, datos meteorológicos, cargas, caudales, catálogo, ediciones normativas ni requisitos del profesor.
 
 ## Claude — Inventario arquitectónico y auditoría geométrica
 
