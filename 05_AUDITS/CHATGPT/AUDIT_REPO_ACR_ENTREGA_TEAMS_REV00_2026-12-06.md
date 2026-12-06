@@ -11,7 +11,7 @@
 
 ## 1. Estado y avance
 
-**Avance de preparación documental: 10%.** Se confirmó el acceso al repositorio, se inspeccionó el árbol de `main` y se identificaron el plano arquitectónico PDF/DWG/DXF, el libro maestro de cargas, los módulos de clase, las notas, la carta psicrométrica, el reglamento panameño y catálogos. Este porcentaje no representa avance de ingeniería calculada.
+**Avance de preparación documental: 10%.** (La posterior inspección preliminar del Excel es un avance separado y parcialmente reutilizable; la inspección de Ground Floor quedó anulada por corrección de alcance.) Se confirmó el acceso al repositorio, se inspeccionó el árbol de `main` y se identificaron el plano arquitectónico PDF/DWG/DXF, el libro maestro de cargas, los módulos de clase, las notas, la carta psicrométrica, el reglamento panameño y catálogos. Este porcentaje no representa avance de ingeniería calculada.
 
 No se aumenta el porcentaje hasta incorporar resultados numéricos verificables, un trazado CAD medido y una selección de equipo sustentada.
 
