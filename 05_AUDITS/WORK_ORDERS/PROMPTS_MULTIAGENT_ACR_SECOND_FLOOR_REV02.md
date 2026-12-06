@@ -33,6 +33,7 @@
 15. El libro Excel adjunto contiene datos de demostración de Washington, D.C. y una fila de cubierta de 1,200 ft² que da 4,300.8 Btu/h. **No reutilizar ningún valor demostrativo como dato del proyecto.**
 16. Preferencia inicial por YORK no significa obligación. Todos los catálogos facilitados en clase pueden evaluarse, siempre que el modelo elegido sea del tipo correcto y su selección se justifique. Los catálogos YORK YMC2 identificados son de chillers centrífugos, no de manejadoras.
 17. No declarar diseño terminado por haber dibujado líneas o por haber generado cálculos una IA. Reconciliar memoria, Excel, CAD, fichas de fabricante y PDF.
+18. Dato de sitio confirmado por el estudiante (2026-12-06): el edificio es un **hotel ubicado en la provincia de Los Santos, región de Azuero, Panamá**. No inventar municipio, corregimiento, dirección, coordenadas ni altitud; solicitarlos o dejarlos explícitamente pendientes. En la planta SECOND FLOOR hay camas y aparatos sanitarios visibles, pero los espacios no tienen rótulos de uso: toda clasificación de habitación/baño/circulación derivada de símbolos debe permanecer como candidata hasta confirmación.
 
 ---
 
@@ -202,7 +203,7 @@ Para cada observación incluye hoja/celda, fórmula actual, resultado, fórmula 
 
 **Función:** leer los catálogos de clase y preparar una matriz técnica de modelos utilizables, sin seleccionar equipo prematuramente.
 
-**Adjuntar:** PDF Second Floor + los catálogos enumerados en la sección 2, en especial los tres de manejadoras y los dos de difusores/rejillas.
+**Adjuntar:** PDF SECOND_FLOOR_PLAN_REV02 y todos los catálogos de manejadoras/rejillas/difusores de la sección 2, incluidos los incorporados recientemente: CATALOGO DE UMA JOHNSON.pdf y CM_YSM_Air_Handling_Unit_Catalogue_(1).pdf. Comparar también Carrier y manejadoras generales. Cuando esté calculada la carga, adjuntar el schedule de cargas y CFM por recinto.
 
 ### Prompt
 
@@ -263,32 +264,37 @@ Trabaja solo en `main`; no crear ramas. No borrar archivos, no reescribir el his
 
 # 8. Gemini — Condiciones climáticas y verificación reglamentaria de Panamá
 
-**Función:** localizar condiciones exteriores y requisitos de ventilación aplicables sin asumir que el edificio está en la sede UTP Azuero.
+**Función:** localizar condiciones exteriores y requisitos de ventilación aplicables al hotel del proyecto en Los Santos Province, Azuero, sin inventar la localidad exacta.
 
-**Adjuntar:** PDF SECOND_FLOOR_PLAN_REV02, `RAV-Panama-2013.pdf`, los 9 módulos del curso, notas pertinentes y carta psicrométrica imperial.
+**Datos del sitio confirmados por el estudiante (2026-12-06):**
+- Tipo de edificio: **hotel**.
+- Ubicación conocida: **provincia de Los Santos, región de Azuero, Panamá**.
+- Municipio, corregimiento, dirección exacta, coordenadas y altitud: **PENDIENTES**. No inferir Las Tablas, Chitré, Pedasí, Tonosí u otra localidad por contexto.
+- La lámina SECOND FLOOR muestra camas, aparatos sanitarios, una circulación central, escaleras y símbolos X. No tiene rótulos de recintos; separar uso hotelero confirmado a nivel de edificio de la clasificación tentativa de cada celda.
 
-### Prompt
+**Adjuntar:** PDF SECOND_FLOOR_PLAN_REV02, RAV-Panama-2013.pdf, los 9 módulos del curso, notas pertinentes y carta psicrométrica imperial.
 
-Actúa como investigador técnico HVAC especializado en Panamá. Investiga las condiciones de diseño y los requisitos reglamentarios para la zona seleccionada de SECOND FLOOR.
+### Prompt actualizado para Gemini
 
-1. Busca primero en los documentos si aparece la ubicación real del edificio (municipio, corregimiento, provincia). No asumas que está en UTP Azuero.
-2. Si el sitio no aparece, no selecciones una estación meteorológica; indica que la ubicación es un dato bloqueante.
-3. Examina el RAV-Panama-2013.pdf, identifica resolución, publicación, secciones, tablas, valores y unidades relevantes.
-4. Verifica el estado reglamentario actual y posibles modificaciones/interpretaciones posteriores usando fuentes oficiales de JTIA, Gaceta Oficial, Procuraduría y ETESA. Cita enlace, número, fecha, página/tabla y fecha de consulta.
-5. Identifica temperaturas/humedad exteriores de diseño disponibles para la localidad, distinguiendo máximos climatológicos de condiciones coincidentes de diseño.
-6. Investiga el criterio de abril a las 15:00 como hipótesis del estudiante. Busca datos horarios de ETESA representativos del sitio; no conviertas el mes/hora en una condición válida sin evidencia.
-7. Extrae los mínimos de ventilación exterior por uso, personas y área de la tabla normativa aplicable. No asignes una fila a un espacio sin conocer su uso.
-8. Verifica las condiciones interiores y los requisitos de cuarto de máquinas, espacio para ductos y aire exterior.
-9. Explica cómo trasladar DB/WB/RH a la carta psicrométrica imperial y qué datos requieren altitud/presión barométrica.
-10. Separa norma obligatoria, material académico, recomendación de fabricante y criterio de ingeniería.
+Actúa como investigador técnico HVAC especializado en Panamá. Actualiza la base de diseño climático y reglamentaria para la zona seleccionada de SECOND FLOOR de un hotel en la provincia de Los Santos, Azuero.
 
-**Entregable:**
-- `CLIMATE_AND_REGULATORY_DESIGN_BASIS_SECOND_FLOOR_REV00.md`
+1. Usa como dato confirmado por el estudiante que el proyecto es un **hotel en la provincia de Los Santos, Azuero**. No digas que toda ubicación es desconocida. Mantén municipio, corregimiento, dirección, coordenadas y altitud como pendientes hasta obtenerlos.
+2. Identifica y compara las estaciones meteorológicas ETESA de Los Santos y las estaciones vecinas potencialmente representativas. Indica nombre, ubicación, elevación, distancia aproximada solo cuando se conozcan coordenadas, disponibilidad temporal y variables medidas. Puedes preparar una lista corta de estaciones candidatas, pero **no declares una estación definitiva ni condiciones de diseño finales sin municipio/corregimiento y altitud del hotel**.
+3. Examina el RAV-Panama-2013.pdf y extrae resolución, publicación, secciones, tablas, valores y unidades relevantes con páginas concretas.
+4. Verifica el estado reglamentario actual y posibles modificaciones/interpretaciones posteriores con fuentes oficiales de JTIA, Gaceta Oficial, Procuraduría y ETESA. Cita enlace, número, fecha, página/tabla y fecha de consulta. Distingue cambios en el comité consultivo de cambios al texto técnico del RAV.
+5. Identifica condiciones exteriores de diseño pertinentes a Los Santos, distinguiendo máximos climatológicos absolutos de condiciones coincidentes DB/WB o DB/RH. No combines máximos no coincidentes.
+6. Evalúa abril a las 15:00 como hipótesis temporal del estudiante. Busca series horarias de ETESA para las estaciones candidatas de Los Santos; compara abril con otros meses y horas cuando los datos disponibles lo permitan. No supongas que abril/15:00 es el máximo válido solo porque el estudiante lo indicó.
+7. Usa el **uso hotelero confirmado** para identificar las categorías normativas potenciales (por ejemplo, guest rooms, hotel corridors, public toilets, stairways u otras que realmente correspondan). La distribución gráfica no tiene rótulos, así que marca cada espacio como candidato y solicita confirmación de su función antes de fijar ocupación y ventilación definitiva. Extrae los mínimos de ventilación exterior por personas y área de la tabla normativa aplicable.
+8. Verifica condiciones interiores, requisitos de cuarto de máquinas, espacios de ductos, tomas/descargas y aire exterior, con las páginas concretas del RAV.
+9. Explica cómo trasladar DB/WB/RH a la carta psicrométrica imperial y qué datos requieren altitud/presión barométrica. No plotees estados de diseño usando una presión asumida sin indicarla.
+10. Separa norma obligatoria, material académico, recomendación de fabricante, dato confirmado por el estudiante e inferencia de ingeniería.
+11. Cierra con una lista priorizada de los datos que aún debe confirmar el estudiante; no bloquees el trabajo preliminar que sí pueda realizarse con la provincia y uso ya conocidos.
 
-**Destino local:** `05_AUDITS/GEMINI/`
+**Entregable actualizado:** CLIMATE_AND_REGULATORY_DESIGN_BASIS_SECOND_FLOOR_REV01.md
+
+**Destino local:** 05_AUDITS/GEMINI/
 
 ---
-
 # 9. Grok — Revisión técnica independiente y recálculo
 
 **Función:** buscar errores de principio y recalcular resultados que produzcan los otros agentes. No confiar en resultados solo por provenir de una IA.
