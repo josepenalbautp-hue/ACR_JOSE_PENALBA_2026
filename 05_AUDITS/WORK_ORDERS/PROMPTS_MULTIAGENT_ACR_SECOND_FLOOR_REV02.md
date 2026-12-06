@@ -22,7 +22,7 @@
    - `02_EXPORTACIONES/DXF/ACR_Jose_Penalba_REV00.dxf`
    - `04_STANDARDS_AND_REGULATIONS/EXCEL/Commercial_Cooling_Load_Automation_Chapter6_Master.xlsx`
 6. Cualquier DWG o XLSX de trabajo debe ser una copia REV01/WORKING separada.
-7. No asumir que toda la planta baja es una sola zona térmica. Definir una zona continua y homogénea por uso/condiciones; justificar qué espacios se incluyen y excluyen.
+7. No asumir que todo SECOND FLOOR es una sola zona térmica. Definir una zona continua y homogénea por uso/condiciones; justificar qué espacios se incluyen y excluyen.
 8. Los pasillos, baños, escaleras, estacionamientos y exteriores no se acondicionan automáticamente. Justificar su inclusión o exclusión.
 9. El mes abril y la hora 15:00 son la condición temporal indicada por el estudiante; deben contrastarse con la estación ETESA aplicable y las fuentes climáticas. No tomarlos como condición meteorológica demostrada.
 10. La distribución de aire proporcional al área `CFM_i = CFM_total × A_i/A_total` es, como máximo, una estimación preliminar cuando las cargas por ft² sean semejantes. El reparto final debe derivarse de la carga sensible de cada recinto y comprobarse con ventilación y balance de aire.
