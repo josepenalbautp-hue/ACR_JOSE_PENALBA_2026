@@ -1,3 +1,5 @@
+> **AVISO DE CORRECCIÓN DE ALCANCE — 2026-12-06:** El estudiante confirma que la planta correcta para el diseño es `SECOND_FLOOR_PLAN_REV02.pdf`. El archivo `GROUND_FLOOR_PLAN_REV02.pdf` fue incluido por error en el RAR y NO es la planta de diseño. Las observaciones arquitectónicas de Ground Floor de este informe quedan anuladas para la entrega. La auditoría del Excel maestro y su identificación de datos de demostración sí se conservan como hallazgos válidos. No reutilizar áreas, recintos ni conclusiones geométricas de Ground Floor.
+
 # AUDITORÍA DE ARCHIVOS ADJUNTOS — GROUND FLOOR + EXCEL MAESTRO
 
 **Proyecto:** ACR José Peñalba 2026  
