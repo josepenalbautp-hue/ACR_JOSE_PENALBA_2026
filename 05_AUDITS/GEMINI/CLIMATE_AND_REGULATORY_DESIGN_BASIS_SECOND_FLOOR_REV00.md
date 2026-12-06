@@ -86,3 +86,16 @@ En una carta psicrométrica en unidades imperiales (como la carta de temperatura
 | **Recomendación de fabricante** | Documentación técnica, cartas o guías emitidas por fabricantes o proveedores de equipos/software sobre el uso de sus productos o herramientas. | Carta psicrométrica imperial de Venmar CES / Hands Down Software (unidades I-P, presión barométrica $29.921inHg$ a nivel del mar). |
 | **Criterio de ingeniería** | Juicio técnico profesional aplicado para estructurar el análisis, evitar supuestos no respaldados, separar condiciones coincidentes de extremos y definir qué datos son bloqueantes antes de diseñar. | Detener la asignación de estación meteorológica y valores climáticos hasta confirmar la ubicación real, no asumir UTP Azuero, no validar "abril a las 15:00" sin series horarias de ETESA y no asignar filas de ventilación sin conocer el uso de cada espacio. |
 
+
+---
+
+## ADENDA DE DATOS DEL SITIO — 2026-12-06 (posterior al informe inicial)
+
+**Esta adenda registra información aportada directamente por el estudiante; no debe atribuirse a la inspección original de documentos realizada por Gemini.**
+
+- **Uso general del edificio:** hotel — confirmado por el estudiante.
+- **Ubicación disponible:** provincia de Los Santos, región de Azuero, Panamá — confirmada por el estudiante.
+- **Municipio, corregimiento, dirección exacta, coordenadas y altitud:** no informados todavía.
+- **Programa aparente de SECOND FLOOR:** el plano muestra camas, aparatos sanitarios, circulación y escaleras, pero no incluye rótulos funcionales. La denominación individual de cada recinto y la ocupación siguen pendientes de confirmación.
+
+**Efecto sobre las conclusiones originales:** la afirmación de que no se conoce ninguna ubicación geográfica queda parcialmente supersedida: la provincia ya es conocida. Sigue siendo correcto que no se puede fijar una estación ETESA definitiva ni cerrar DB/WB/HR de diseño sin localidad y altitud. Se solicita a Gemini emitir una revisión REV01, comparar estaciones ETESA candidatas de Los Santos y evaluar abril a las 15:00 con datos disponibles, sin inventar municipio ni estación definitiva.
