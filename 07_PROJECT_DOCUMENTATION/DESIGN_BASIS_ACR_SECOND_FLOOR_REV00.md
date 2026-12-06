@@ -10,6 +10,18 @@
 **Rama única:** `main`  
 **Estado:** Alcance corregido; base de diseño incompleta; no es memoria de cálculo final.
 
+## 0.1 Datos del sitio confirmados por el estudiante — 2026-12-06
+
+| Parámetro | Estado | Base |
+|---|---|---|
+| Uso general del edificio | **HOTEL — confirmado por el estudiante** | Confirmación directa del estudiante |
+| Provincia | **LOS SANTOS, AZUERO, PANAMÁ — confirmada** | Confirmación directa del estudiante |
+| Municipio y corregimiento | PENDIENTE | No informado |
+| Dirección, coordenadas y altitud | PENDIENTE | No informadas |
+| Uso oficial de cada recinto de SECOND FLOOR | PENDIENTE DE RECONCILIACIÓN | La planta muestra camas, aparatos sanitarios, circulación y escaleras, pero no contiene rótulos de recintos |
+
+La clasificación visual de los espacios como habitaciones de huéspedes, baños, circulación, escaleras o espacios técnicos es preliminar hasta confirmar cada uso. La provincia permite identificar estaciones ETESA candidatas en Los Santos, pero no basta para fijar una estación, altitud ni condición meteorológica definitiva.
+
 ## 1. Alcance obligatorio
 
 La planta seleccionada para la tarea es **SECOND FLOOR**.
@@ -60,7 +72,7 @@ No se debe asumir que todo el segundo piso es una única zona de control si hay 
 
 ## 5. Condiciones climáticas
 
-Abril a las 15:00 es una condición indicada por el estudiante/profesor como periodo crítico de análisis. No se debe considerar validada sin:
+Abril a las 15:00 es una condición indicada por el estudiante/profesor como periodo crítico de análisis. El hotel está confirmado en la provincia de Los Santos, Azuero; aún falta el municipio/corregimiento y la altitud. No se debe considerar validada sin:
 - ubicación exacta del edificio;
 - estación meteorológica ETESA aplicable;
 - DB/RH o DB/WB coincidentes;
@@ -94,16 +106,17 @@ Los catálogos YORK YMC2 localizados son de chillers centrífugos; no acreditan 
 
 | Parámetro | Estado |
 |---|---|
-| Municipio/localización exacta del edificio | PENDIENTE |
+| Provincia del edificio | Los Santos, Azuero, Panamá — CONFIRMADA por el estudiante |
+| Municipio/corregimiento/dirección/coord. y altitud exactas | PENDIENTE |
 | Unidades geométricas reales de DWG ACR | PENDIENTE |
 | Correspondencia DWG/DXF/PDF SECOND FLOOR | PENDIENTE |
-| Room schedule / nombres de recintos | PENDIENTE |
+| Room schedule / nombres y uso específico de cada recinto | PENDIENTE; uso general hotel confirmado |
 | Área y dimensiones de cada recinto | PENDIENTE |
 | Altura de piso/techo y espacios de plafón | PENDIENTE |
 | Orientación norte y fachadas expuestas | PENDIENTE |
 | Tipo de vidrio, U-factor, SHGC y sombreado | PENDIENTE |
 | Materiales/U-values de muros, techo y losas | PENDIENTE |
-| Ocupación y horarios | PENDIENTE |
+| Ocupación y horarios hoteleros por recinto | PENDIENTE |
 | Alumbrado y cargas de equipo | PENDIENTE |
 | Ventilación exterior por uso | PENDIENTE |
 | Temperatura/humedad interiores definitivas | PENDIENTE |
@@ -114,10 +127,10 @@ Los catálogos YORK YMC2 localizados son de chillers centrífugos; no acreditan 
 
 La revisión de Ground Floor no cuenta como auditoría arquitectónica válida porque fue la planta equivocada. La inspección del Excel maestro sí sigue siendo útil.
 
-**Avance global revisado: 11 %.**
+**Avance global revisado: 12 %.**
 - Repositorio, estructura y control de alcance: 10 puntos completados.
 - Inspección preliminar del Excel maestro: 1 punto reconocido.
-- Inspección de PDF aplicable SECOND FLOOR y auditoría CAD: 0 puntos hasta revisar la planta correcta.
+- Primer hito parcial CAD (1 punto): inventario de capas/bloques/entidades de SECOND FLOOR y extracción de 35 celdas candidatas incorporados a CSV; este crédito cubre únicamente el levantamiento inicial, no convierte las áreas u² a unidades reales ni aprueba usos/recintos.
 - Carga, psicrometría, ductos, difusores, UMA y PDF final: 0 puntos.
 
 No aumentar el porcentaje por emitir prompts, leer nombres de archivos o preparar herramientas; solo por resultados técnicos verificables.
