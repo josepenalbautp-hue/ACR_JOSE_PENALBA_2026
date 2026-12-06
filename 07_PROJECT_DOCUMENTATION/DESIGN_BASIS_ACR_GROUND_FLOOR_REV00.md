@@ -1,3 +1,5 @@
+> **DOCUMENTO SUPERSEDED:** la selección GROUND FLOOR fue un error de archivo. La planta vigente es SECOND FLOOR. Consultar `07_PROJECT_DOCUMENTATION/DESIGN_BASIS_ACR_SECOND_FLOOR_REV00.md`. No usar este archivo como base de diseño.
+
 # DESIGN BASIS — ACR GROUND FLOOR ZONE — REV00
 
 Fecha: 2026-12-06  
