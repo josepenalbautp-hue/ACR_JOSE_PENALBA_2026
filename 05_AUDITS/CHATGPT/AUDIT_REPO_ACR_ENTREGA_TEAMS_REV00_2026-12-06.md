@@ -1,3 +1,12 @@
+> **ARCHIVAL / SUPERSEDED FOR CURRENT DESIGN — DO NOT USE AS THE ACTIVE DESIGN BASIS.**
+>
+> This REV00 report preserves the initial repository audit and the earlier, incorrect GROUND FLOOR scope decision. Its GROUND FLOOR selection, room/area interpretations, and statements that SECOND FLOOR was only an alternative are obsolete. The student corrected the scope to **SECOND FLOOR** under change notice CN-001. The current controlling documents are:
+> - 05_AUDITS/CHATGPT/CHANGE_NOTICE_SCOPE_CORRECTION_SECOND_FLOOR_CN001_2026-12-06.md
+> - 07_PROJECT_DOCUMENTATION/DESIGN_BASIS_ACR_SECOND_FLOOR_REV00.md
+> - 05_AUDITS/WORK_ORDERS/PROMPTS_MULTIAGENT_ACR_SECOND_FLOOR_REV02.md
+>
+> Current student-confirmed site data: **hotel, Los Santos Province, Azuero, Panama**. Exact municipality, corregimiento, site address/coordinates, and altitude are still pending. Use this old report only as an audit-history record and for findings explicitly retained by the controlling documents. Do not follow its obsolete GROUND FLOOR instructions.
+>
 # AUDITORÍA INICIAL — ENTREGA AIRE ACONDICIONADO Y REFRIGERACIÓN
 
 **Proyecto:** ACR José Peñalba 2026  
