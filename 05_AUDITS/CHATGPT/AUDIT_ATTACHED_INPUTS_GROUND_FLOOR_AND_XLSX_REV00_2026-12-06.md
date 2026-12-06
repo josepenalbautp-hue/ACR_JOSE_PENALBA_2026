@@ -148,25 +148,25 @@ Los dos últimos están identificados como material de chillers; no se deben usa
 
 ## 6. Avance global — corregido tras el cambio de planta
 
-La ponderación total se conserva en 100 puntos:
+Se conserva la ponderación anterior de 100 puntos:
 - Organización del repositorio, alcance y control de versiones: 10 %.
-- Auditoría de fuentes de cálculo (Excel): 2 % máximo asignado a esta fase.
+- Inspección preliminar de fuentes PDF/XLSX: 10 %.
 - Auditoría geométrica CAD e inventario de recintos: 10 %.
 - Cálculo de carga: 25 %.
 - Análisis psicrométrico: 10 %.
 - Trazado/dimensionamiento de ductos: 15 %.
 - Selección de difusores: 8 %.
 - Selección de UMA: 7 %.
-- Coordinación CAD, PDF y QA final: 13 %.
+- Coordinación CAD, PDF y QA final: 5 %.
 
 Estado:
-- Organización y control documental: 10 puntos.
-- Inspección preliminar del Excel maestro: 1 punto reconocido, limitado a la identificación de hojas, datos de demostración y cobertura/estado de tablas. No equivale a una auditoría de fórmulas terminada.
-- Inspección del PDF GROUND FLOOR: 0 puntos para el diseño, porque era el plano equivocado.
-- Inspección de SECOND FLOOR y auditoría geométrica CAD: 0 puntos hasta inspeccionar la fuente correcta.
-- Cálculos, ductos, difusores, selección de UMA y PDF final: 0 puntos.
+- Organización y control documental: 100 % de la etapa = 10 puntos.
+- Inspección preliminar de fuentes PDF/XLSX: 10 % de la etapa = 1 punto. Se conserva únicamente el reconocimiento preliminar del Excel maestro: hojas, datos demostrativos y estados de tablas. No equivale a auditoría de fórmulas terminada.
+- Inspección del PDF GROUND FLOOR: 0 puntos para el diseño porque era el plano equivocado.
+- Inspección de SECOND FLOOR y auditoría geométrica CAD: 0 puntos hasta revisar visualmente la fuente correcta y contrastar DWG/DXF.
+- Cálculo, psicrometría, ductos, difusores, UMA y PDF final: 0 puntos.
 
-**Avance global vigente: 11 %.** El resultado se reduce desde 12 % porque la inspección visual de GROUND FLOOR no es aplicable a la entrega. La auditoría inicial del Excel se conserva parcialmente porque ese mismo workbook se utilizará en SECOND FLOOR.
+**Avance global vigente: 11 %.** Se reduce desde 12 % porque la inspección visual de GROUND FLOOR no aplica al alcance correcto. La auditoría preliminar del Excel se conserva parcialmente porque ese mismo workbook será utilizado para SECOND FLOOR.
 
 ## 7. Próximo hito
 
