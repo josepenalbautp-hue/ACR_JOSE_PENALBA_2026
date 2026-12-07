@@ -12,6 +12,7 @@
 
 ## Working files
 
+- `ROOM_LOAD_INPUTS_SECOND_FLOOR_REV00.csv`: provisional second-floor candidate register. It preserves geometry in drawing units (`u`, `u²`) and keeps unverified load/design inputs blank; see its companion README and validation report before use.
 - INPUTS_ROOM_BY_ROOM.xlsx: geometry, confirmed room use, orientation, envelope, glass, occupancy, lighting, equipment, ventilation, and infiltration by room.
 - LOAD_CALCULATION_REV00.xlsx: a project copy of the master workbook; never overwrite the original.
 - ROOM_LOAD_SUMMARY.csv: sensible, latent, and total load by room.
