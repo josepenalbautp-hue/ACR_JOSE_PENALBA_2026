@@ -1,0 +1,8 @@
+﻿Element,Design flow (CFM),Preliminary round diameter (in),Velocity (fpm),Status
+Supply feeder,1000,16,716,Preliminary; route length/fittings pending
+Upper corridor trunk,625,12,796,5 rooms x 125 CFM
+Lower corridor trunk,375,10,688,3 rooms x 125 CFM
+Supply branch per guest room,125,6,637,8 branches; balance damper required
+Return total,800,18,453,Two return grilles at 400 CFM each
+Bathroom exhaust manifold,200,8,573,8 bathrooms x 25 CFM; discharge outdoors
+Bathroom exhaust branch,25,4,286,8 branches

@@ -1,0 +1,49 @@
+﻿Parameter,Value,Units / status
+Scenario,A - Sensible afternoon,
+Outdoor DB,95.0,degF
+Outdoor WB,78.0,degF
+Outdoor RH,47.28320840142672,%
+Outdoor humidity ratio,0.016806852002002683,lbw/lbda
+Outdoor enthalpy,33.67930478726849,Btu/lb
+Indoor DB,75.0,degF
+Indoor RH,50.0,%
+Indoor humidity ratio,0.00925349862911936,lbw/lbda
+Indoor enthalpy,20.45846349550349,Btu/lb
+OA flow,200.0,CFM
+OA total load,11898.757162588505,Btu/h
+OA sensible load,4320.0,Btu/h
+OA latent load,7578.757162588505,Btu/h
+Base area,839.4558455775996,ft2 conditional
+Base load density,25.0,Btu/h-ft2 assumed
+Base load total,20986.39613943999,Btu/h
+Total zone load,32885.15330202849,Btu/h
+Sensible zone load,21109.11691155199,Btu/h
+Latent zone load,11776.036390476504,Btu/h
+TR,2.740429441835708,TR
+Calculated supply CFM,977.27393109037,CFM
+Adopted supply,1000.0,CFM preliminary
+Preselected capacity,3.0,TR provisional
+Scenario,B - High-latent sensitivity,
+Outdoor DB,92.0,degF
+Outdoor WB,80.0,degF
+Outdoor RH,59.743954136970544,%
+Outdoor humidity ratio,0.01943457623970014,lbw/lbda
+Outdoor enthalpy,35.83153579077955,Btu/lb
+Indoor DB,75.0,degF
+Indoor RH,50.0,%
+Indoor humidity ratio,0.00925349862911936,lbw/lbda
+Indoor enthalpy,20.45846349550349,Btu/lb
+OA flow,200.0,CFM
+OA total load,13835.765065748452,Btu/h
+OA sensible load,3672.0,Btu/h
+OA latent load,10163.765065748452,Btu/h
+Base area,839.4558455775996,ft2 conditional
+Base load density,25.0,Btu/h-ft2 assumed
+Base load total,20986.39613943999,Btu/h
+Total zone load,34822.161205188444,Btu/h
+Sensible zone load,20461.11691155199,Btu/h
+Latent zone load,14361.044293636449,Btu/h
+TR,2.901846767099037,TR
+Calculated supply CFM,947.27393109037,CFM
+Adopted supply,1000.0,CFM preliminary
+Preselected capacity,3.0,TR provisional

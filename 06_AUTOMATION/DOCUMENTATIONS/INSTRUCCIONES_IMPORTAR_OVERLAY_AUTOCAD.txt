@@ -1,0 +1,11 @@
+INSTRUCCIONES - HVAC_OVERLAY_SECOND_FLOOR_PRELIMINARY_REV00.dxf
+
+1) No trabajes sobre el DWG original. Abre ACC Jose Penalba.dwg y ejecuta SAVEAS para crear una copia de trabajo REV00.
+2) Abre el DXF HVAC_OVERLAY_SECOND_FLOOR_PRELIMINARY_REV00.dxf en AutoCAD.
+3) En el DXF: UCS -> World; selecciona las entidades del overlay y usa COPYBASE con punto base 0,0,0.
+4) Cambia a la copia de trabajo del DWG y ejecuta PASTEORIG. El overlay fue generado usando las coordenadas CAD de los bloques de cama del inventario; no lo escales ni lo rotes al insertarlo.
+5) Verifica visualmente que SD-01...SD-08 queden dentro de cada habitación y que los dos ramales principales puedan recorrer los corredores sin invadir puertas, vigas, rociadores ni rutas de evacuación.
+6) Los layers comienzan con HVAC-. Puedes apagarlos o aislarlos para revisar el trazado.
+7) La ubicación de UMA-01 está deliberadamente fuera del plano y como TBD. No coloques equipo en una celda UNKNOWN ni en un shaft X sin confirmación.
+8) El DXF conserva las coordenadas como unidades de dibujo (u). No establece INSUNITS. Solo configura el ploteo 1:100 si una cota independiente confirma 1u=1m.
+9) Guarda exclusivamente la copia de trabajo. La red es un anteproyecto de trazado y debe revisarse contra el plano arquitectónico completo.
